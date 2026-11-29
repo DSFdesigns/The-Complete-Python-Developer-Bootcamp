@@ -11,6 +11,6 @@ basket.sort()
 basket.reverse()
 print(basket)
 # Practice Area
-cats = ['gato', 'chubby', 'young', 'kan chan', 'racoon']
+cats = ['gato', 'gato', 'chubby', 'young', 'kan chan', 'racoon']
 cats.sort()
 print(cats.count('gato'))

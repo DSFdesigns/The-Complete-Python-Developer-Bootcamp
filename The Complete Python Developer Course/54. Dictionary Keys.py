@@ -7,7 +7,7 @@ dictionary = {
 
 cats _ {
 	'shrine': ['Debu', 'Young', 'Sick'],
-	
+	'234': 'bye'
 }
 
 print(dictionary['123'])
