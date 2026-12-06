@@ -12,27 +12,6 @@ class Cat:
         self.name = name
         self.age = age
 
-    def oldest_cat(li):
-        cats = {
-        	'gato' : 10,
-        	'debu' : 18,
-        	'young' : 11,
-        	'kan' : 9
-        }
-        for item in li:
-            if item % 1 == 0:
-                oldest.append(cats)
-        return max(oldest)
-        print('The oldest cat is x years old.')
-
-print(Cat)
-
-cats = {
-	'gato' : 10,
-	'debu' : 18,
-	'young' : 11,
-	'kan' : 10
-}
 
 gato1 = Cat('Debu', 18)
 gato2 = Cat('Young', 11)
