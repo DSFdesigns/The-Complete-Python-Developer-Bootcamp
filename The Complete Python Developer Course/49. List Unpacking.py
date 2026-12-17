@@ -1,8 +1,17 @@
 # List Unpacking
-a,b,c, *other, d = [1,2,3,4,5,6,7,8,9]
+#a,b,c, *other, d = [1,2,3,4,5,6,7,8,9]
 
-print(a)
-print(b)
+#print(a)
+#print(b)
+#print(c)
+#print(other)
+#print(d)
+
+# Practice:
+Saitama, Nagano = ['Gato', 'Debu']
+print(Saitama)
+print(Nagano)
+
+a, *b, c, d, e = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 print(c)
-print(other)
-print(d)
+print(b)
