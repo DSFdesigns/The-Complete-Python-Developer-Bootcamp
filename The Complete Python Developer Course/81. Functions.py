@@ -22,7 +22,7 @@
 
 # Example 2
 #cats = ['Debu', 'Young', 'Kan', 'Gato']
-cats = ['Kan']
+cats = 'Debu'
 
 def show_cats():
 	if cats == 'Kan':
@@ -32,6 +32,7 @@ def show_cats():
 show_cats()
 
 # Example 3:
+	
 
 
 
