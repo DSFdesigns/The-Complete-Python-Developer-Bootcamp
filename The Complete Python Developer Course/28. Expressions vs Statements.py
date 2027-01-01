@@ -5,3 +5,5 @@ iq = 100 # This is a statement
 user_age = iq / 5 # This is an expression
 
 print(user_age)
+
+

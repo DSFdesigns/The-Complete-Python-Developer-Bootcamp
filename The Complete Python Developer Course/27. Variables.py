@@ -24,7 +24,7 @@ userIq = 190
 user_age = iq/4
 a = user_age
 # (print) multiple variables at once
-a,b,c = 1,2,3
+a,b,c,d = 1,2,3,8
 print(a)
 print(b)
 print(c)
@@ -33,3 +33,5 @@ PI = 3.14
 
 # __ dunder double underscores (do not touch)
 __hihi = "hi"
+
+print(d)

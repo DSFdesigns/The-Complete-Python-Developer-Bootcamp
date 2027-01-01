@@ -13,3 +13,9 @@ first_name = 'Andre'
 last_name = 'Faulkner'
 full_name = first_name + ' ' + last_name
 print(full_name)
+
+fname = 'Dre'
+lname = 'cool'
+fullName = fname + ' ' + lname
+print(fname + ' ' + lname)
+print(fullName)
